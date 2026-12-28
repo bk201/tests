@@ -929,6 +929,7 @@ class CRD(Base):
                                 "name": harvester_config_name
                             },
                             "name": "pool1",
+                            "drainBeforeDelete": True,
                             "quantity": quantity,
                             "unhealthyNodeTimeout": "0s"
                         }
@@ -1103,6 +1104,7 @@ class CRD(Base):
                     "name": harvester_config_name
                 },
                 "name": "worker-pool",
+                "drainBeforeDelete": True,
                 "quantity": int(worker_count),
                 "unhealthyNodeTimeout": "0s"
             }
